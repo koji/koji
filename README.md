@@ -71,7 +71,7 @@
 | What I build with | Stack |
 | :--- | :--- |
 | **Frontend & apps** | TypeScript, React, styled-components, CSS Modules, Tailwind CSS |
-| **Frontend toolchain & test** | Vite, Webpack, jest, vitest, React Testing Library, Cypress, eslint, prettier, oxlint, oxfmt|
+| **Frontend toolchain & test** | Vite, Webpack, jest, vitest, React Testing Library, Cypress, eslint, prettier, oxlint, oxfmt, stylint|
 | **Backend & AI** | Node.js, Python, FastAPI, LLM APIs |
 | **Infra & security** | Docker, GitHub Actions, Linux, dependency auditing |
 | **Creative & hardware** | Stable Diffusion, Arduino, Raspberry Pi, Figma |
