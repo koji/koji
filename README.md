@@ -70,7 +70,7 @@
 
 | What I build with | Stack |
 | :--- | :--- |
-| **Frontend & apps** | TypeScript, React, Vite, Tailwind CSS |
+| **Frontend & apps** | TypeScript, React, Vite, styled-components, CSS Modules, Tailwind CSS |
 | **Backend & AI** | Node.js, Python, FastAPI, LLM APIs |
 | **Infra & security** | Docker, GitHub Actions, Linux, dependency auditing |
 | **Creative & hardware** | Stable Diffusion, Arduino, Raspberry Pi, Figma |
